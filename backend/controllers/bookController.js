@@ -1,7 +1,5 @@
 const Book = require('../models/Book');
 
-
-
 const createBook = async (req, res) => {
     try {
         const { title, author, subtitle, chapters } = req.body;
